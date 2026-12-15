@@ -1,0 +1,56 @@
+@media (max-width:1000px){
+  .nav-links{gap:.9rem}.nav-links a{font-size:.8rem}
+  .projects{grid-template-columns:1fr 1fr}.certs{grid-template-columns:1fr 1fr}
+}
+@media (max-width:820px){
+  .nav-toggle{display:block}
+  .nav-links{position:fixed;inset:0 0 0 30%;background:var(--bg2);flex-direction:column;justify-content:center;gap:1.4rem;padding:2rem;transform:translateX(100%);transition:transform .4s var(--ease);border-left:1px solid var(--line);visibility:hidden}
+  .nav-links.open{transform:none;visibility:visible}.nav-links a{font-size:1.2rem}
+  .hero{grid-template-columns:1fr;padding-top:6.5rem;min-height:auto}
+  .portrait{max-width:320px;order:-1}
+  .two{grid-template-columns:1fr;gap:1rem}
+  .project.feature{flex-direction:column}.project.feature .p-visual{min-height:200px}.project.feature .p-body{padding:1.5rem}
+  .section{padding:5rem 0}
+  .scrub{height:360vh}
+}
+@media (max-width:600px){
+  .projects,.certs{grid-template-columns:1fr}
+  .ach li{grid-template-columns:1fr;gap:.2rem}
+  .edu li{grid-template-columns:56px 1fr}.edu em{grid-column:2}
+  .contact-list li{grid-template-columns:80px 1fr}
+  .footer{flex-direction:column;gap:.5rem}
+}
+@media (max-width:820px){
+  .rings{left:50%;top:35%}
+  .doc{min-height:360px}
+}
+@media (max-width:700px){
+  .modal-card{padding:3rem 1.2rem 1.8rem}
+}
+@media (max-width:820px){
+  .f1{left:-2%}.f2{right:-2%}.f3{left:0}
+  .hero-bg{height:100%}
+  .project.feature .p-visual{min-height:220px}
+  .foot-row{flex-direction:column;gap:.5rem}
+}
+
+@media (max-width:1080px){
+  .nav-toggle{display:block}
+  .nav-links{position:fixed;inset:0 0 0 30%;background:var(--bg2);flex-direction:column;justify-content:center;align-items:flex-start;gap:1.4rem;padding:2rem;transform:translateX(100%);transition:transform .4s var(--ease);border-left:1px solid var(--line);visibility:hidden}
+  .nav-links.open{transform:none;visibility:visible}
+  .nav-links a{font-size:1.2rem}
+}
+@media (max-width:900px){
+  .about-grid{grid-template-columns:1fr;gap:2.5rem}
+  .about-visual{order:-1;width:min(320px,78%)}
+  .skill-grid{grid-template-columns:1fr 1fr}
+  .lab{grid-template-columns:1fr}
+  .proj-track{grid-template-columns:1fr}
+}
+@media (max-width:600px){
+  .skill-grid,.cat-list{grid-template-columns:1fr}
+  .stat b{font-size:2rem}
+  .contact-list li{grid-template-columns:90px 1fr 24px}
+  .contact-list a{font-size:1.05rem}
+  .g1{left:-4%}.g3{left:-4%}.g2,.g4{right:-4%}
+}

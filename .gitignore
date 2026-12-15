@@ -1,0 +1,15 @@
+# OS and editor files
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
+
+# Vercel local CLI metadata
+.vercel
+
+# Logs and dependencies
+*.log
+node_modules/
+
+# Duplicate root resume PDF (served from assets/documents/Kamal_Kannan_Resume.pdf)
+KAMALAKANNAN.pdf
